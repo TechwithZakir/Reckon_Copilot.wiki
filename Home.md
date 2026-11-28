@@ -1,3 +1,5 @@
+![Banner](https://techwithzakir.github.io/Reckon_Copilot/banner.svg)
+
 # Reckon Copilot: an AI assistant inside the ERP
 
 Reckon Copilot is an AI assistant that lives inside the ERP Desk. It understands the page a user is on, answers from what that user is allowed to see, surfaces insights and alerts, and can prepare ERP actions that the user reviews and approves. It is part of the AI direction of [ReckonERP](https://app.reckon.tech).
